@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://triple-lab.github.io/</loc></url>
+<url><loc>https://triple-lab.github.io/projects/</loc></url>
+<url><loc>https://triple-lab.github.io/blog/</loc></url>
+<url><loc>https://triple-lab.github.io/cv/</loc></url>
+<url><loc>https://triple-lab.github.io/contact/</loc></url>
+<url><loc>https://triple-lab.github.io/projects/nas-space-audit/</loc></url>
+<url><loc>https://triple-lab.github.io/projects/threat-model-coverage-audit/</loc></url>
+<url><loc>https://triple-lab.github.io/blog/missing-fields/</loc></url>
+<url><loc>https://triple-lab.github.io/blog/readonly-nas/</loc></url>
+<url><loc>https://triple-lab.github.io/blog/tool-boundaries/</loc></url>
+<url><loc>https://triple-lab.github.io/blog/size-before-hash/</loc></url>
+<url><loc>https://triple-lab.github.io/blog/agent-regression/</loc></url>
+<url><loc>https://triple-lab.github.io/blog/testing-to-agents/</loc></url>
+</urlset>

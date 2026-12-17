@@ -1,0 +1,48 @@
+{
+  "root": "sample",
+  "file_count": 4,
+  "total_bytes": 6291456,
+  "duplicate_bytes": 2097152,
+  "duplicate_groups": [
+    {
+      "size_bytes": 2097152,
+      "sha256": "5b766f6d76a999636fd93b4e039d5a32187f84a19c0950449f0c721da0223914",
+      "paths": [
+        "backup.bin",
+        "original.bin"
+      ]
+    }
+  ],
+  "empty_files": [
+    "empty.txt"
+  ],
+  "largest_files": [
+    {
+      "path": "other.bin",
+      "size_bytes": 2097152
+    },
+    {
+      "path": "original.bin",
+      "size_bytes": 2097152
+    },
+    {
+      "path": "backup.bin",
+      "size_bytes": 2097152
+    },
+    {
+      "path": "empty.txt",
+      "size_bytes": 0
+    }
+  ],
+  "extensions": {
+    ".bin": {
+      "count": 3,
+      "size_bytes": 6291456
+    },
+    ".txt": {
+      "count": 1,
+      "size_bytes": 0
+    }
+  },
+  "errors": []
+}
